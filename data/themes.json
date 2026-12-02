@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "profile_version": "1.0",
-  "as_of": "2026-11-30",
-  "calculated_at": "2026-12-01T12:06:37.968455+00:00",
+  "as_of": "2026-12-02",
+  "calculated_at": "2026-12-02T18:29:12.714237+00:00",
   "theme_selection": {
     "label": "LOW",
-    "dispersion": 0.0848,
-    "median_correlation": 0.8711,
-    "outperforming_spy_fraction": 0.2,
+    "dispersion": 0.0383,
+    "median_correlation": 0.8951,
+    "outperforming_spy_fraction": 0.4,
     "eligible_themes": 5
   },
   "stress_context": {
@@ -35,8 +35,8 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 38.28,
-        "label": "Bear",
+        "score": 49.84,
+        "label": "Neutral",
         "eligible_n": 5,
         "eligible_members": [
           "ANET",
@@ -46,12 +46,12 @@
           "MRVL"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.4369,
-          "relative_trend_consistency": 0.5238
+          "risk_adjusted_relative_strength": -0.1747,
+          "relative_trend_consistency": 0.5397
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 28.16,
-          "relative_trend_consistency": 61.9
+          "risk_adjusted_relative_strength": 41.26,
+          "relative_trend_consistency": 69.84
         }
       },
       "velocity": {
@@ -60,8 +60,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.143676,
-        "rs_momentum": -0.145734,
+        "rs_level": -0.137522,
+        "rs_momentum": -0.013789,
         "eligible_n": 5,
         "eligible_members": [
           "ANET",
@@ -72,7 +72,7 @@
         ]
       },
       "heat": {
-        "score": 28.18,
+        "score": 66.03,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -85,49 +85,49 @@
           "MRVL"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.0196,
-          "breadth_change": -0.4,
-          "dollar_volume_robust_z": -0.4563
+          "risk_adjusted_excess_return": 0.072,
+          "breadth_change": 0.4,
+          "dollar_volume_robust_z": 0.1131
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 49.02,
-          "breadth_change": 8.33,
-          "dollar_volume_robust_z": 27.19
+          "risk_adjusted_excess_return": 53.6,
+          "breadth_change": 91.67,
+          "dollar_volume_robust_z": 52.83
         },
         "breadth": {
-          "now_above": 0,
-          "past_above": 2,
+          "now_above": 2,
+          "past_above": 0,
           "eligible_n": 5
         },
         "activity": {
-          "positive_z_n": 2,
+          "positive_z_n": 3,
           "eligible_n": 5,
-          "max_dollar_volume_share": 0.591,
+          "max_dollar_volume_share": 0.5616,
           "stock_z": {
-            "ANET": 0.5796,
-            "CRDO": -1.1721,
-            "ALAB": -0.4563,
-            "AVGO": 0.5438,
-            "MRVL": -0.6717
+            "ANET": 1.0071,
+            "CRDO": -0.5119,
+            "ALAB": -0.4475,
+            "AVGO": 0.1131,
+            "MRVL": 0.4418
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 3,
         "positive_10d_eligible_n": 5,
         "leave_one_out": {
-          "removed": "ALAB",
-          "score": 30.05
+          "removed": "ANET",
+          "score": 56.95
         }
       },
       "turning_watch": {
         "active": false,
         "eligible": true,
         "reasons": [
-          "RS oversold",
           "deep drawdown",
+          "breadth recovering",
           "no new relative low"
         ],
-        "rs_percentile": 0.0754,
-        "drawdown_252d": -0.3676,
+        "rs_percentile": 0.1944,
+        "drawdown_252d": -0.3593,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -163,8 +163,8 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 24.47,
-        "label": "Weak",
+        "score": 32.02,
+        "label": "Bear",
         "eligible_n": 4,
         "eligible_members": [
           "COHR",
@@ -173,12 +173,12 @@
           "CIEN"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.6185,
-          "relative_trend_consistency": 0.4603
+          "risk_adjusted_relative_strength": -0.4117,
+          "relative_trend_consistency": 0.4762
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 22.04,
-          "relative_trend_consistency": 30.16
+          "risk_adjusted_relative_strength": 29.41,
+          "relative_trend_consistency": 38.1
         }
       },
       "velocity": {
@@ -187,8 +187,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.234155,
-        "rs_momentum": -0.24581,
+        "rs_level": -0.192091,
+        "rs_momentum": -0.035024,
         "eligible_n": 4,
         "eligible_members": [
           "COHR",
@@ -198,7 +198,7 @@
         ]
       },
       "heat": {
-        "score": 39.85,
+        "score": 58.58,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -210,36 +210,36 @@
           "LITE"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 0.1171,
-          "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.9526
+          "risk_adjusted_excess_return": 0.4802,
+          "breadth_change": 0.25,
+          "dollar_volume_robust_z": -0.5978
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 55.86,
-          "breadth_change": 50.0,
-          "dollar_volume_robust_z": 13.69
+          "risk_adjusted_excess_return": 74.01,
+          "breadth_change": 79.17,
+          "dollar_volume_robust_z": 22.56
         },
         "breadth": {
-          "now_above": 0,
+          "now_above": 1,
           "past_above": 0,
           "eligible_n": 4
         },
         "activity": {
-          "positive_z_n": 0,
+          "positive_z_n": 1,
           "eligible_n": 4,
-          "max_dollar_volume_share": 0.4559,
+          "max_dollar_volume_share": 0.4594,
           "stock_z": {
-            "COHR": -0.0822,
-            "LITE": -1.0326,
-            "AAOI": -1.2533,
-            "CIEN": -0.8726
+            "COHR": 0.9396,
+            "LITE": -0.7118,
+            "AAOI": -1.0871,
+            "CIEN": -0.4838
           }
         },
-        "positive_10d_n": 1,
+        "positive_10d_n": 3,
         "positive_10d_eligible_n": 4,
         "leave_one_out": {
           "removed": "COHR",
-          "score": 35.4
+          "score": 44.31
         }
       },
       "turning_watch": {
@@ -248,10 +248,11 @@
         "reasons": [
           "RS oversold",
           "deep drawdown",
+          "breadth recovering",
           "no new relative low"
         ],
-        "rs_percentile": 0.0873,
-        "drawdown_252d": -0.5723,
+        "rs_percentile": 0.1429,
+        "drawdown_252d": -0.5485,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -285,8 +286,8 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 27.81,
-        "label": "Weak",
+        "score": 32.29,
+        "label": "Bear",
         "eligible_n": 4,
         "eligible_members": [
           "AMAT",
@@ -295,12 +296,12 @@
           "ASML"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.6997,
-          "relative_trend_consistency": 0.4921
+          "risk_adjusted_relative_strength": -0.58,
+          "relative_trend_consistency": 0.5079
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 20.01,
-          "relative_trend_consistency": 46.03
+          "risk_adjusted_relative_strength": 23.0,
+          "relative_trend_consistency": 53.97
         }
       },
       "velocity": {
@@ -309,8 +310,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.164429,
-        "rs_momentum": -0.153466,
+        "rs_level": -0.155113,
+        "rs_momentum": -0.077976,
         "eligible_n": 4,
         "eligible_members": [
           "AMAT",
@@ -320,7 +321,7 @@
         ]
       },
       "heat": {
-        "score": 46.74,
+        "score": 46.44,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -332,14 +333,14 @@
           "LRCX"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.4154,
+          "risk_adjusted_excess_return": -0.128,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": 0.4393
+          "dollar_volume_robust_z": -0.0856
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 29.23,
+          "risk_adjusted_excess_return": 43.6,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 60.98
+          "dollar_volume_robust_z": 45.72
         },
         "breadth": {
           "now_above": 0,
@@ -347,33 +348,32 @@
           "eligible_n": 4
         },
         "activity": {
-          "positive_z_n": 3,
+          "positive_z_n": 1,
           "eligible_n": 4,
-          "max_dollar_volume_share": 0.3209,
+          "max_dollar_volume_share": 0.311,
           "stock_z": {
-            "AMAT": 0.61,
-            "LRCX": 1.9579,
-            "KLAC": 0.2686,
-            "ASML": -0.0882
+            "AMAT": 0.0247,
+            "LRCX": -1.0332,
+            "KLAC": -0.0498,
+            "ASML": -0.1214
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 1,
         "positive_10d_eligible_n": 4,
         "leave_one_out": {
           "removed": "KLAC",
-          "score": 45.89
+          "score": 43.1
         }
       },
       "turning_watch": {
         "active": false,
         "eligible": true,
         "reasons": [
-          "RS oversold",
           "deep drawdown",
           "no new relative low"
         ],
-        "rs_percentile": 0.131,
-        "drawdown_252d": -0.4861,
+        "rs_percentile": 0.1548,
+        "drawdown_252d": -0.478,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -404,7 +404,7 @@
       "related_members": [],
       "watch_members": [],
       "strength": {
-        "score": 52.65,
+        "score": 45.41,
         "label": "Neutral",
         "eligible_n": 5,
         "eligible_members": [
@@ -415,22 +415,22 @@
           "ORCL"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.0943,
-          "relative_trend_consistency": 0.5397
+          "risk_adjusted_relative_strength": -0.2332,
+          "relative_trend_consistency": 0.5238
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 45.28,
-          "relative_trend_consistency": 69.84
+          "risk_adjusted_relative_strength": 38.34,
+          "relative_trend_consistency": 61.9
         }
       },
       "velocity": {
         "state": "Lagging",
         "raw_state": "Improving",
         "candidate": "Improving",
-        "candidate_days": 1,
+        "candidate_days": 2,
         "confirmed": false,
-        "rs_level": -0.027987,
-        "rs_momentum": 0.012554,
+        "rs_level": -0.04382,
+        "rs_momentum": 0.020076,
         "eligible_n": 5,
         "eligible_members": [
           "MSFT",
@@ -441,7 +441,7 @@
         ]
       },
       "heat": {
-        "score": 39.12,
+        "score": 53.13,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -454,37 +454,37 @@
           "ORCL"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.3992,
-          "breadth_change": -0.2,
-          "dollar_volume_robust_z": 0.4924
+          "risk_adjusted_excess_return": -0.3575,
+          "breadth_change": 0.0,
+          "dollar_volume_robust_z": 1.1351
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 30.04,
-          "breadth_change": 25.0,
-          "dollar_volume_robust_z": 62.31
+          "risk_adjusted_excess_return": 32.13,
+          "breadth_change": 50.0,
+          "dollar_volume_robust_z": 77.25
         },
         "breadth": {
           "now_above": 1,
-          "past_above": 2,
+          "past_above": 1,
           "eligible_n": 5
         },
         "activity": {
           "positive_z_n": 3,
           "eligible_n": 5,
-          "max_dollar_volume_share": 0.2546,
+          "max_dollar_volume_share": 0.2686,
           "stock_z": {
-            "MSFT": 0.4924,
-            "GOOGL": 0.9114,
-            "AMZN": 1.4004,
-            "META": -0.1143,
-            "ORCL": -0.1566
+            "MSFT": 1.1351,
+            "GOOGL": 1.1936,
+            "AMZN": 1.2759,
+            "META": -0.5312,
+            "ORCL": -0.7781
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 3,
         "positive_10d_eligible_n": 5,
         "leave_one_out": {
           "removed": "GOOGL",
-          "score": 31.32
+          "score": 42.01
         }
       },
       "turning_watch": {
@@ -494,8 +494,8 @@
           "Lagging→Improving",
           "no new relative low"
         ],
-        "rs_percentile": 0.6746,
-        "drawdown_252d": -0.1507,
+        "rs_percentile": 0.6071,
+        "drawdown_252d": -0.1562,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -528,7 +528,7 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 47.9,
+        "score": 57.06,
         "label": "Neutral",
         "eligible_n": 5,
         "eligible_members": [
@@ -539,22 +539,22 @@
           "POWL"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.2861,
+          "risk_adjusted_relative_strength": -0.0245,
           "relative_trend_consistency": 0.5556
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 35.69,
+          "risk_adjusted_relative_strength": 48.78,
           "relative_trend_consistency": 76.39
         }
       },
       "velocity": {
         "state": "Lagging",
-        "raw_state": "Lagging",
-        "candidate": "Lagging",
-        "candidate_days": 0,
-        "confirmed": true,
-        "rs_level": -0.069277,
-        "rs_momentum": -0.053091,
+        "raw_state": "Improving",
+        "candidate": "Improving",
+        "candidate_days": 1,
+        "confirmed": false,
+        "rs_level": -0.026302,
+        "rs_momentum": 0.029309,
         "eligible_n": 5,
         "eligible_members": [
           "ETN",
@@ -565,7 +565,7 @@
         ]
       },
       "heat": {
-        "score": 55.64,
+        "score": 73.61,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -578,48 +578,50 @@
           "POWL"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 0.5568,
-          "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.1901
+          "risk_adjusted_excess_return": 0.8782,
+          "breadth_change": 0.2,
+          "dollar_volume_robust_z": 0.4549
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 76.42,
-          "breadth_change": 50.0,
-          "dollar_volume_robust_z": 40.49
+          "risk_adjusted_excess_return": 84.45,
+          "breadth_change": 75.0,
+          "dollar_volume_robust_z": 61.37
         },
         "breadth": {
-          "now_above": 0,
+          "now_above": 1,
           "past_above": 0,
           "eligible_n": 5
         },
         "activity": {
-          "positive_z_n": 2,
+          "positive_z_n": 4,
           "eligible_n": 5,
-          "max_dollar_volume_share": 0.6541,
+          "max_dollar_volume_share": 0.6275,
           "stock_z": {
-            "ETN": 0.5879,
-            "GEV": 0.646,
-            "HUBB": -0.1901,
-            "NVT": -0.6431,
-            "POWL": -0.3024
+            "ETN": 0.4549,
+            "GEV": 0.2653,
+            "HUBB": 0.6849,
+            "NVT": -1.1022,
+            "POWL": 0.4845
           }
         },
-        "positive_10d_n": 2,
+        "positive_10d_n": 5,
         "positive_10d_eligible_n": 5,
         "leave_one_out": {
           "removed": "POWL",
-          "score": 53.11
+          "score": 62.54
         }
       },
       "turning_watch": {
-        "active": false,
+        "active": true,
         "eligible": true,
         "reasons": [
           "deep drawdown",
+          "Lagging→Improving",
+          "breadth recovering",
           "no new relative low"
         ],
-        "rs_percentile": 0.2937,
-        "drawdown_252d": -0.316,
+        "rs_percentile": 0.377,
+        "drawdown_252d": -0.2776,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -649,7 +651,7 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 30.21,
+        "score": 34.09,
         "label": "Bear",
         "eligible_n": 2,
         "eligible_members": [
@@ -657,11 +659,11 @@
           "SKHY"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.3953,
+          "risk_adjusted_relative_strength": -0.2846,
           "relative_trend_consistency": 0.4603
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 30.24,
+          "risk_adjusted_relative_strength": 35.77,
           "relative_trend_consistency": 30.16
         }
       },
@@ -671,8 +673,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.179013,
-        "rs_momentum": -0.198745,
+        "rs_level": -0.13852,
+        "rs_momentum": -0.094056,
         "eligible_n": 2,
         "eligible_members": [
           "MU",
@@ -680,7 +682,7 @@
         ]
       },
       "heat": {
-        "score": 51.2,
+        "score": 57.23,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -690,14 +692,14 @@
           "SKHY"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.0356,
+          "risk_adjusted_excess_return": 0.3507,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": 0.2146
+          "dollar_volume_robust_z": 0.1662
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 48.22,
+          "risk_adjusted_excess_return": 67.53,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 55.36
+          "dollar_volume_robust_z": 54.15
         },
         "breadth": {
           "now_above": 0,
@@ -707,13 +709,13 @@
         "activity": {
           "positive_z_n": 1,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.9141,
+          "max_dollar_volume_share": 0.9087,
           "stock_z": {
-            "MU": 0.7576,
-            "SKHY": -0.3284
+            "MU": 0.4385,
+            "SKHY": -0.1061
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 2,
         "positive_10d_eligible_n": 2,
         "leave_one_out": {
           "removed": "SKHY",
@@ -756,7 +758,7 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 19.9,
+        "score": 23.69,
         "label": "Weak",
         "eligible_n": 3,
         "eligible_members": [
@@ -765,12 +767,12 @@
           "WDC"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.8799,
-          "relative_trend_consistency": 0.4603
+          "risk_adjusted_relative_strength": -0.7994,
+          "relative_trend_consistency": 0.4762
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 15.5,
-          "relative_trend_consistency": 30.16
+          "risk_adjusted_relative_strength": 17.51,
+          "relative_trend_consistency": 38.1
         }
       },
       "velocity": {
@@ -779,8 +781,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.25101,
-        "rs_momentum": -0.254519,
+        "rs_level": -0.22762,
+        "rs_momentum": -0.113855,
         "eligible_n": 3,
         "eligible_members": [
           "SNDK",
@@ -789,7 +791,7 @@
         ]
       },
       "heat": {
-        "score": 36.62,
+        "score": 50.38,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -800,14 +802,14 @@
           "WDC"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 0.1971,
+          "risk_adjusted_excess_return": 0.4495,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -1.7838
+          "dollar_volume_robust_z": -0.4266
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 59.86,
+          "risk_adjusted_excess_return": 72.48,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 0.0
+          "dollar_volume_robust_z": 28.67
         },
         "breadth": {
           "now_above": 0,
@@ -815,20 +817,20 @@
           "eligible_n": 3
         },
         "activity": {
-          "positive_z_n": 0,
+          "positive_z_n": 1,
           "eligible_n": 3,
-          "max_dollar_volume_share": 0.6998,
+          "max_dollar_volume_share": 0.7219,
           "stock_z": {
-            "SNDK": -1.1862,
-            "STX": -2.0203,
-            "WDC": -1.7838
+            "SNDK": 0.1749,
+            "STX": -0.4266,
+            "WDC": -0.866
           }
         },
         "positive_10d_n": 2,
         "positive_10d_eligible_n": 3,
         "leave_one_out": {
-          "removed": "WDC",
-          "score": 32.77
+          "removed": "STX",
+          "score": 48.04
         }
       },
       "turning_watch": {
@@ -838,8 +840,8 @@
           "RS oversold",
           "deep drawdown"
         ],
-        "rs_percentile": 0.0556,
-        "drawdown_252d": -0.5724,
+        "rs_percentile": 0.0595,
+        "drawdown_252d": -0.5599,
         "no_new_relative_low": false,
         "stress_caution": false
       },
@@ -872,19 +874,19 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 42.94,
-        "label": "Bear",
+        "score": 47.5,
+        "label": "Neutral",
         "eligible_n": 2,
         "eligible_members": [
           "NVDA",
           "AMD"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.3717,
+          "risk_adjusted_relative_strength": -0.2415,
           "relative_trend_consistency": 0.5397
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 31.41,
+          "risk_adjusted_relative_strength": 37.93,
           "relative_trend_consistency": 69.84
         }
       },
@@ -894,8 +896,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.186504,
-        "rs_momentum": -0.216435,
+        "rs_level": -0.158189,
+        "rs_momentum": -0.106316,
         "eligible_n": 2,
         "eligible_members": [
           "NVDA",
@@ -903,7 +905,7 @@
         ]
       },
       "heat": {
-        "score": 48.38,
+        "score": 50.72,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -913,14 +915,14 @@
           "NVDA"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.3747,
+          "risk_adjusted_excess_return": -0.1069,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": 0.5556
+          "dollar_volume_robust_z": 0.2999
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 31.27,
+          "risk_adjusted_excess_return": 44.65,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 63.89
+          "dollar_volume_robust_z": 57.5
         },
         "breadth": {
           "now_above": 0,
@@ -930,10 +932,10 @@
         "activity": {
           "positive_z_n": 1,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.7412,
+          "max_dollar_volume_share": 0.7474,
           "stock_z": {
-            "NVDA": 1.1903,
-            "AMD": -0.0792
+            "NVDA": 0.741,
+            "AMD": -0.1412
           }
         },
         "positive_10d_n": 0,
@@ -951,8 +953,8 @@
           "deep drawdown",
           "no new relative low"
         ],
-        "rs_percentile": 0.0159,
-        "drawdown_252d": -0.3404,
+        "rs_percentile": 0.0397,
+        "drawdown_252d": -0.3125,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -984,7 +986,7 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 40.68,
+        "score": 41.4,
         "label": "Bear",
         "eligible_n": 3,
         "eligible_members": [
@@ -993,11 +995,11 @@
           "ASX"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.1643,
+          "risk_adjusted_relative_strength": -0.1438,
           "relative_trend_consistency": 0.4762
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 41.78,
+          "risk_adjusted_relative_strength": 42.81,
           "relative_trend_consistency": 38.1
         }
       },
@@ -1007,8 +1009,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.117451,
-        "rs_momentum": -0.138314,
+        "rs_level": -0.10807,
+        "rs_momentum": -0.057213,
         "eligible_n": 3,
         "eligible_members": [
           "TSM",
@@ -1017,7 +1019,7 @@
         ]
       },
       "heat": {
-        "score": 52.11,
+        "score": 58.13,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -1028,14 +1030,14 @@
           "TSM"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 0.0031,
+          "risk_adjusted_excess_return": 0.3692,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": 0.2469
+          "dollar_volume_robust_z": 0.2369
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 50.16,
+          "risk_adjusted_excess_return": 68.46,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 56.17
+          "dollar_volume_robust_z": 55.92
         },
         "breadth": {
           "now_above": 0,
@@ -1045,18 +1047,18 @@
         "activity": {
           "positive_z_n": 2,
           "eligible_n": 3,
-          "max_dollar_volume_share": 0.9131,
+          "max_dollar_volume_share": 0.9197,
           "stock_z": {
-            "TSM": 0.9825,
-            "AMKR": -0.4741,
-            "ASX": 0.2469
+            "TSM": 0.3689,
+            "AMKR": -1.1383,
+            "ASX": 0.2369
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 3,
         "positive_10d_eligible_n": 3,
         "leave_one_out": {
-          "removed": "AMKR",
-          "score": 53.48
+          "removed": "ASX",
+          "score": 48.94
         }
       },
       "turning_watch": {
@@ -1066,8 +1068,8 @@
           "deep drawdown",
           "no new relative low"
         ],
-        "rs_percentile": 0.2063,
-        "drawdown_252d": -0.3744,
+        "rs_percentile": 0.2103,
+        "drawdown_252d": -0.3628,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -1098,7 +1100,7 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 56.1,
+        "score": 59.04,
         "label": "Neutral",
         "eligible_n": 3,
         "eligible_members": [
@@ -1107,22 +1109,22 @@
           "AAON"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.0861,
+          "risk_adjusted_relative_strength": -0.0019,
           "relative_trend_consistency": 0.5714
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 45.7,
+          "risk_adjusted_relative_strength": 49.91,
           "relative_trend_consistency": 80.36
         }
       },
       "velocity": {
         "state": "Improving",
-        "raw_state": "Improving",
-        "candidate": "Improving",
-        "candidate_days": 0,
-        "confirmed": true,
-        "rs_level": -0.022505,
-        "rs_momentum": 0.005312,
+        "raw_state": "Leading",
+        "candidate": "Leading",
+        "candidate_days": 1,
+        "confirmed": false,
+        "rs_level": 0.002187,
+        "rs_momentum": 0.115048,
         "eligible_n": 3,
         "eligible_members": [
           "VRT",
@@ -1131,7 +1133,7 @@
         ]
       },
       "heat": {
-        "score": 53.21,
+        "score": 55.07,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -1142,14 +1144,14 @@
           "VRT"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 0.3017,
+          "risk_adjusted_excess_return": 0.6272,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.1089
+          "dollar_volume_robust_z": -0.2594
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 65.08,
+          "risk_adjusted_excess_return": 78.18,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 44.56
+          "dollar_volume_robust_z": 37.03
         },
         "breadth": {
           "now_above": 1,
@@ -1157,20 +1159,20 @@
           "eligible_n": 3
         },
         "activity": {
-          "positive_z_n": 1,
+          "positive_z_n": 0,
           "eligible_n": 3,
-          "max_dollar_volume_share": 0.8108,
+          "max_dollar_volume_share": 0.8123,
           "stock_z": {
-            "VRT": -0.1089,
-            "MOD": -0.3388,
-            "AAON": 0.2393
+            "VRT": -0.2055,
+            "MOD": -0.3308,
+            "AAON": -0.2594
           }
         },
-        "positive_10d_n": 1,
+        "positive_10d_n": 3,
         "positive_10d_eligible_n": 3,
         "leave_one_out": {
           "removed": "MOD",
-          "score": 50.66
+          "score": 53.46
         }
       },
       "turning_watch": {
@@ -1180,8 +1182,8 @@
           "deep drawdown",
           "no new relative low"
         ],
-        "rs_percentile": 0.4048,
-        "drawdown_252d": -0.46,
+        "rs_percentile": 0.4405,
+        "drawdown_252d": -0.4417,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -1209,30 +1211,30 @@
       "related_members": [],
       "watch_members": [],
       "strength": {
-        "score": 43.75,
-        "label": "Bear",
+        "score": 57.23,
+        "label": "Neutral",
         "eligible_n": 2,
         "eligible_members": [
           "SNPS",
           "CDNS"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": 0.0477,
-          "relative_trend_consistency": 0.4444
+          "risk_adjusted_relative_strength": 0.3767,
+          "relative_trend_consistency": 0.4603
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 52.38,
-          "relative_trend_consistency": 23.61
+          "risk_adjusted_relative_strength": 68.83,
+          "relative_trend_consistency": 30.16
         }
       },
       "velocity": {
         "state": "Weakening",
-        "raw_state": "Weakening",
-        "candidate": "Weakening",
-        "candidate_days": 0,
-        "confirmed": true,
-        "rs_level": 0.003223,
-        "rs_momentum": -0.072252,
+        "raw_state": "Lagging",
+        "candidate": "Lagging",
+        "candidate_days": 1,
+        "confirmed": false,
+        "rs_level": -0.00969,
+        "rs_momentum": -0.062125,
         "eligible_n": 2,
         "eligible_members": [
           "SNPS",
@@ -1240,7 +1242,7 @@
         ]
       },
       "heat": {
-        "score": 21.31,
+        "score": 40.08,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -1250,27 +1252,27 @@
           "SNPS"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.3274,
-          "breadth_change": -1.0,
-          "dollar_volume_robust_z": -0.3938
+          "risk_adjusted_excess_return": -0.225,
+          "breadth_change": 0.0,
+          "dollar_volume_robust_z": -0.3703
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 33.63,
-          "breadth_change": 0.0,
-          "dollar_volume_robust_z": 30.31
+          "risk_adjusted_excess_return": 38.75,
+          "breadth_change": 50.0,
+          "dollar_volume_robust_z": 31.48
         },
         "breadth": {
           "now_above": 0,
-          "past_above": 2,
+          "past_above": 0,
           "eligible_n": 2
         },
         "activity": {
           "positive_z_n": 0,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.5307,
+          "max_dollar_volume_share": 0.554,
           "stock_z": {
-            "SNPS": -0.3389,
-            "CDNS": -0.4487
+            "SNPS": -0.0764,
+            "CDNS": -0.6643
           }
         },
         "positive_10d_n": 0,
@@ -1286,8 +1288,8 @@
         "reasons": [
           "no new relative low"
         ],
-        "rs_percentile": 0.5278,
-        "drawdown_252d": -0.2092,
+        "rs_percentile": 0.7143,
+        "drawdown_252d": -0.2098,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -1315,7 +1317,7 @@
       "related_members": [],
       "watch_members": [],
       "strength": {
-        "score": 38.08,
+        "score": 39.7,
         "label": "Bear",
         "eligible_n": 2,
         "eligible_members": [
@@ -1323,22 +1325,22 @@
           "VST"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.0804,
+          "risk_adjusted_relative_strength": -0.0342,
           "relative_trend_consistency": 0.4286
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 45.98,
+          "risk_adjusted_relative_strength": 48.29,
           "relative_trend_consistency": 19.64
         }
       },
       "velocity": {
         "state": "Lagging",
-        "raw_state": "Lagging",
-        "candidate": "Lagging",
-        "candidate_days": 0,
-        "confirmed": true,
-        "rs_level": -0.06472,
-        "rs_momentum": -0.050016,
+        "raw_state": "Improving",
+        "candidate": "Improving",
+        "candidate_days": 1,
+        "confirmed": false,
+        "rs_level": -0.00299,
+        "rs_momentum": 0.025845,
         "eligible_n": 2,
         "eligible_members": [
           "CEG",
@@ -1346,7 +1348,7 @@
         ]
       },
       "heat": {
-        "score": 17.18,
+        "score": 50.43,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -1356,30 +1358,30 @@
           "VST"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -1.3736,
-          "breadth_change": -0.5,
-          "dollar_volume_robust_z": -0.0324
+          "risk_adjusted_excess_return": 0.1458,
+          "breadth_change": 0.0,
+          "dollar_volume_robust_z": -0.1202
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 3.16,
-          "breadth_change": 0.0,
-          "dollar_volume_robust_z": 48.38
+          "risk_adjusted_excess_return": 57.29,
+          "breadth_change": 50.0,
+          "dollar_volume_robust_z": 43.99
         },
         "breadth": {
           "now_above": 0,
-          "past_above": 1,
+          "past_above": 0,
           "eligible_n": 2
         },
         "activity": {
-          "positive_z_n": 1,
+          "positive_z_n": 0,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.6432,
+          "max_dollar_volume_share": 0.6019,
           "stock_z": {
-            "CEG": 0.5975,
-            "VST": -0.6624
+            "CEG": -0.0572,
+            "VST": -0.1832
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 1,
         "positive_10d_eligible_n": 2,
         "leave_one_out": {
           "removed": "VST",
@@ -1391,10 +1393,11 @@
         "eligible": true,
         "reasons": [
           "deep drawdown",
+          "Lagging→Improving",
           "no new relative low"
         ],
-        "rs_percentile": 0.6984,
-        "drawdown_252d": -0.3126,
+        "rs_percentile": 0.7421,
+        "drawdown_252d": -0.2604,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -1425,7 +1428,7 @@
       ],
       "watch_members": [],
       "strength": {
-        "score": 15.99,
+        "score": 20.92,
         "label": "Weak",
         "eligible_n": 2,
         "eligible_members": [
@@ -1433,12 +1436,12 @@
           "NBIS"
         ],
         "raw": {
-          "risk_adjusted_relative_strength": -0.923,
-          "relative_trend_consistency": 0.4286
+          "risk_adjusted_relative_strength": -0.7096,
+          "relative_trend_consistency": 0.4444
         },
         "factor_scores": {
-          "risk_adjusted_relative_strength": 14.43,
-          "relative_trend_consistency": 19.64
+          "risk_adjusted_relative_strength": 19.76,
+          "relative_trend_consistency": 23.61
         }
       },
       "velocity": {
@@ -1447,8 +1450,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.363386,
-        "rs_momentum": -0.302326,
+        "rs_level": -0.303889,
+        "rs_momentum": -0.108199,
         "eligible_n": 2,
         "eligible_members": [
           "CRWV",
@@ -1456,7 +1459,7 @@
         ]
       },
       "heat": {
-        "score": 42.5,
+        "score": 46.41,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -1466,14 +1469,14 @@
           "NBIS"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.2835,
+          "risk_adjusted_excess_return": 0.1777,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.1662
+          "dollar_volume_robust_z": -0.3933
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 35.82,
+          "risk_adjusted_excess_return": 58.89,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 41.69
+          "dollar_volume_robust_z": 30.33
         },
         "breadth": {
           "now_above": 0,
@@ -1481,15 +1484,15 @@
           "eligible_n": 2
         },
         "activity": {
-          "positive_z_n": 1,
+          "positive_z_n": 0,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.527,
+          "max_dollar_volume_share": 0.5224,
           "stock_z": {
-            "CRWV": 0.2236,
-            "NBIS": -0.556
+            "CRWV": -0.221,
+            "NBIS": -0.5656
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 1,
         "positive_10d_eligible_n": 2,
         "leave_one_out": {
           "removed": "CRWV",
@@ -1504,8 +1507,8 @@
           "deep drawdown",
           "no new relative low"
         ],
-        "rs_percentile": 0.0476,
-        "drawdown_252d": -0.6237,
+        "rs_percentile": 0.0635,
+        "drawdown_252d": -0.5902,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -1543,8 +1546,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.102466,
-        "rs_momentum": -0.170972,
+        "rs_level": -0.05663,
+        "rs_momentum": -0.017418,
         "eligible_n": 3,
         "eligible_members": [
           "PLTR",
@@ -1553,10 +1556,10 @@
         ]
       },
       "heat": {
-        "score": 45.24,
+        "score": 84.68,
         "hot": false,
         "hot_eligible": true,
-        "single_stock_driven": false,
+        "single_stock_driven": true,
         "eligible_n": 3,
         "eligible_members": [
           "DDOG",
@@ -1564,46 +1567,46 @@
           "SNOW"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 0.1746,
-          "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.4599
+          "risk_adjusted_excess_return": 1.5888,
+          "breadth_change": 0.3333,
+          "dollar_volume_robust_z": 0.7177
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 58.73,
-          "breadth_change": 50.0,
-          "dollar_volume_robust_z": 27.01
+          "risk_adjusted_excess_return": 100.0,
+          "breadth_change": 86.11,
+          "dollar_volume_robust_z": 67.94
         },
         "breadth": {
-          "now_above": 0,
+          "now_above": 1,
           "past_above": 0,
           "eligible_n": 3
         },
         "activity": {
-          "positive_z_n": 1,
+          "positive_z_n": 3,
           "eligible_n": 3,
-          "max_dollar_volume_share": 0.663,
+          "max_dollar_volume_share": 0.6606,
           "stock_z": {
-            "PLTR": -0.4599,
-            "DDOG": 0.1987,
-            "SNOW": -1.0851
+            "PLTR": 0.7177,
+            "DDOG": 0.2004,
+            "SNOW": 2.7189
           }
         },
-        "positive_10d_n": 2,
+        "positive_10d_n": 3,
         "positive_10d_eligible_n": 3,
         "leave_one_out": {
           "removed": "PLTR",
-          "score": 42.2
+          "score": 75.43
         }
       },
       "turning_watch": {
         "active": false,
         "eligible": true,
         "reasons": [
-          "deep drawdown",
+          "breadth recovering",
           "no new relative low"
         ],
-        "rs_percentile": 0.3373,
-        "drawdown_252d": -0.2777,
+        "rs_percentile": 0.4643,
+        "drawdown_252d": -0.233,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -1639,8 +1642,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.26992,
-        "rs_momentum": -0.207955,
+        "rs_level": -0.201468,
+        "rs_momentum": -0.063245,
         "eligible_n": 4,
         "eligible_members": [
           "IONQ",
@@ -1650,7 +1653,7 @@
         ]
       },
       "heat": {
-        "score": 33.86,
+        "score": 55.71,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -1662,14 +1665,14 @@
           "RGTI"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.3301,
+          "risk_adjusted_excess_return": 0.7553,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.7766
+          "dollar_volume_robust_z": -0.2849
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 33.5,
+          "risk_adjusted_excess_return": 81.38,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 18.09
+          "dollar_volume_robust_z": 35.75
         },
         "breadth": {
           "now_above": 0,
@@ -1679,30 +1682,31 @@
         "activity": {
           "positive_z_n": 0,
           "eligible_n": 4,
-          "max_dollar_volume_share": 0.624,
+          "max_dollar_volume_share": 0.6185,
           "stock_z": {
-            "IONQ": -0.6309,
-            "RGTI": -0.7738,
-            "QBTS": -0.8278,
-            "QUBT": -0.7793
+            "IONQ": -0.2932,
+            "RGTI": -0.2766,
+            "QBTS": -0.2598,
+            "QUBT": -0.564
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 4,
         "positive_10d_eligible_n": 4,
         "leave_one_out": {
           "removed": "RGTI",
-          "score": 32.72
+          "score": 54.73
         }
       },
       "turning_watch": {
         "active": false,
         "eligible": true,
         "reasons": [
-          "deep drawdown"
+          "deep drawdown",
+          "no new relative low"
         ],
-        "rs_percentile": 0.1667,
-        "drawdown_252d": -0.653,
-        "no_new_relative_low": false,
+        "rs_percentile": 0.3492,
+        "drawdown_252d": -0.621,
+        "no_new_relative_low": true,
         "stress_caution": false
       },
       "data_quality": {
@@ -1740,8 +1744,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.203769,
-        "rs_momentum": -0.239344,
+        "rs_level": -0.183716,
+        "rs_momentum": -0.178435,
         "eligible_n": 2,
         "eligible_members": [
           "AVAV",
@@ -1749,7 +1753,7 @@
         ]
       },
       "heat": {
-        "score": 23.2,
+        "score": 32.82,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -1759,14 +1763,14 @@
           "KTOS"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.921,
+          "risk_adjusted_excess_return": -0.064,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -1.2952
+          "dollar_volume_robust_z": -1.4331
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 14.47,
+          "risk_adjusted_excess_return": 46.8,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 5.12
+          "dollar_volume_robust_z": 1.67
         },
         "breadth": {
           "now_above": 0,
@@ -1776,13 +1780,13 @@
         "activity": {
           "positive_z_n": 0,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.5178,
+          "max_dollar_volume_share": 0.5238,
           "stock_z": {
-            "AVAV": -1.2989,
-            "KTOS": -1.2914
+            "AVAV": -1.1908,
+            "KTOS": -1.6755
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 1,
         "positive_10d_eligible_n": 2,
         "leave_one_out": {
           "removed": "KTOS",
@@ -1793,11 +1797,12 @@
         "active": false,
         "eligible": true,
         "reasons": [
-          "deep drawdown"
+          "deep drawdown",
+          "no new relative low"
         ],
-        "rs_percentile": 0.3294,
-        "drawdown_252d": -0.7471,
-        "no_new_relative_low": false,
+        "rs_percentile": 0.3611,
+        "drawdown_252d": -0.7408,
+        "no_new_relative_low": true,
         "stress_caution": false
       },
       "data_quality": {
@@ -1833,8 +1838,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.316267,
-        "rs_momentum": -0.220096,
+        "rs_level": -0.285862,
+        "rs_momentum": -0.113116,
         "eligible_n": 3,
         "eligible_members": [
           "OKLO",
@@ -1843,7 +1848,7 @@
         ]
       },
       "heat": {
-        "score": 21.21,
+        "score": 31.19,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -1854,14 +1859,14 @@
           "SMR"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -1.1304,
+          "risk_adjusted_excess_return": -0.2786,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -1.3244
+          "dollar_volume_robust_z": -1.1994
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 9.24,
+          "risk_adjusted_excess_return": 36.07,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 4.39
+          "dollar_volume_robust_z": 7.52
         },
         "breadth": {
           "now_above": 0,
@@ -1871,18 +1876,18 @@
         "activity": {
           "positive_z_n": 0,
           "eligible_n": 3,
-          "max_dollar_volume_share": 0.5385,
+          "max_dollar_volume_share": 0.5566,
           "stock_z": {
-            "OKLO": -1.3244,
-            "SMR": -2.0632,
-            "LEU": -0.943
+            "OKLO": -1.1994,
+            "SMR": -1.2048,
+            "LEU": -0.8458
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 1,
         "positive_10d_eligible_n": 3,
         "leave_one_out": {
           "removed": "OKLO",
-          "score": 18.46
+          "score": 29.4
         }
       },
       "turning_watch": {
@@ -1892,8 +1897,8 @@
           "RS oversold",
           "deep drawdown"
         ],
-        "rs_percentile": 0.0357,
-        "drawdown_252d": -0.7738,
+        "rs_percentile": 0.0476,
+        "drawdown_252d": -0.766,
         "no_new_relative_low": false,
         "stress_caution": false
       },
@@ -1932,8 +1937,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.219136,
-        "rs_momentum": -0.17474,
+        "rs_level": -0.171737,
+        "rs_momentum": -0.018327,
         "eligible_n": 2,
         "eligible_members": [
           "RKLB",
@@ -1941,7 +1946,7 @@
         ]
       },
       "heat": {
-        "score": 43.79,
+        "score": 47.44,
         "hot": false,
         "hot_eligible": false,
         "single_stock_driven": false,
@@ -1951,14 +1956,14 @@
           "RKLB"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.4054,
+          "risk_adjusted_excess_return": 0.4733,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": 0.0651
+          "dollar_volume_robust_z": -0.7532
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 29.73,
+          "risk_adjusted_excess_return": 73.66,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 51.63
+          "dollar_volume_robust_z": 18.67
         },
         "breadth": {
           "now_above": 0,
@@ -1966,18 +1971,18 @@
           "eligible_n": 2
         },
         "activity": {
-          "positive_z_n": 1,
+          "positive_z_n": 0,
           "eligible_n": 2,
-          "max_dollar_volume_share": 0.6498,
+          "max_dollar_volume_share": 0.654,
           "stock_z": {
-            "RKLB": -0.4496,
-            "ASTS": 0.5798
+            "RKLB": -0.6563,
+            "ASTS": -0.8501
           }
         },
-        "positive_10d_n": 0,
+        "positive_10d_n": 2,
         "positive_10d_eligible_n": 2,
         "leave_one_out": {
-          "removed": "RKLB",
+          "removed": "ASTS",
           "score": null
         }
       },
@@ -1985,11 +1990,12 @@
         "active": false,
         "eligible": true,
         "reasons": [
-          "deep drawdown"
+          "deep drawdown",
+          "no new relative low"
         ],
-        "rs_percentile": 0.2143,
-        "drawdown_252d": -0.7118,
-        "no_new_relative_low": false,
+        "rs_percentile": 0.2302,
+        "drawdown_252d": -0.6943,
+        "no_new_relative_low": true,
         "stress_caution": false
       },
       "data_quality": {
@@ -2002,9 +2008,9 @@
       "overlay": {
         "ticker": "SPCX",
         "official_score_member": false,
-        "return_1d": 0.0324,
-        "return_10d": -0.0086,
-        "return_21d": -0.0415
+        "return_1d": 0.0111,
+        "return_10d": -0.0188,
+        "return_21d": 0.0195
       }
     },
     {
@@ -2034,8 +2040,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.288454,
-        "rs_momentum": -0.191721,
+        "rs_level": -0.233358,
+        "rs_momentum": -0.044642,
         "eligible_n": 5,
         "eligible_members": [
           "COIN",
@@ -2046,7 +2052,7 @@
         ]
       },
       "heat": {
-        "score": 40.49,
+        "score": 49.21,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -2059,14 +2065,14 @@
           "RIOT"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -1.208,
+          "risk_adjusted_excess_return": -0.1182,
           "breadth_change": 0.2,
-          "dollar_volume_robust_z": -0.2165
+          "dollar_volume_robust_z": -0.4294
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 7.3,
+          "risk_adjusted_excess_return": 44.09,
           "breadth_change": 75.0,
-          "dollar_volume_robust_z": 39.18
+          "dollar_volume_robust_z": 28.53
         },
         "breadth": {
           "now_above": 1,
@@ -2076,20 +2082,20 @@
         "activity": {
           "positive_z_n": 1,
           "eligible_n": 5,
-          "max_dollar_volume_share": 0.5691,
+          "max_dollar_volume_share": 0.5666,
           "stock_z": {
-            "COIN": -0.7163,
-            "MSTR": -0.2165,
-            "MARA": -1.1955,
-            "RIOT": 0.2809,
-            "CLSK": -0.158
+            "COIN": -0.8403,
+            "MSTR": -0.4294,
+            "MARA": -0.9473,
+            "RIOT": 0.2833,
+            "CLSK": -0.2005
           }
         },
         "positive_10d_n": 1,
         "positive_10d_eligible_n": 5,
         "leave_one_out": {
           "removed": "RIOT",
-          "score": 25.56
+          "score": 32.88
         }
       },
       "turning_watch": {
@@ -2097,11 +2103,12 @@
         "eligible": true,
         "reasons": [
           "deep drawdown",
-          "breadth recovering"
+          "breadth recovering",
+          "no new relative low"
         ],
-        "rs_percentile": 0.1508,
-        "drawdown_252d": -0.5093,
-        "no_new_relative_low": false,
+        "rs_percentile": 0.2262,
+        "drawdown_252d": -0.4708,
+        "no_new_relative_low": true,
         "stress_caution": false
       },
       "data_quality": {
@@ -2137,10 +2144,10 @@
         "state": "Lagging",
         "raw_state": "Leading",
         "candidate": "Leading",
-        "candidate_days": 1,
+        "candidate_days": 2,
         "confirmed": false,
-        "rs_level": 0.102947,
-        "rs_momentum": 0.067366,
+        "rs_level": 0.0851,
+        "rs_momentum": 0.128201,
         "eligible_n": 4,
         "eligible_members": [
           "CRWD",
@@ -2150,7 +2157,7 @@
         ]
       },
       "heat": {
-        "score": 89.73,
+        "score": 88.01,
         "hot": true,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -2162,14 +2169,14 @@
           "ZS"
         ],
         "raw": {
-          "risk_adjusted_excess_return": 2.0051,
+          "risk_adjusted_excess_return": 1.8912,
           "breadth_change": 0.5,
-          "dollar_volume_robust_z": 0.7673
+          "dollar_volume_robust_z": 0.561
         },
         "factor_scores": {
           "risk_adjusted_excess_return": 100.0,
           "breadth_change": 100.0,
-          "dollar_volume_robust_z": 69.18
+          "dollar_volume_robust_z": 64.02
         },
         "breadth": {
           "now_above": 2,
@@ -2179,19 +2186,19 @@
         "activity": {
           "positive_z_n": 3,
           "eligible_n": 4,
-          "max_dollar_volume_share": 0.4557,
+          "max_dollar_volume_share": 0.3897,
           "stock_z": {
-            "CRWD": 0.888,
-            "PANW": 0.6467,
-            "ZS": 1.4901,
-            "FTNT": -0.3743
+            "CRWD": 0.2603,
+            "PANW": 1.7082,
+            "ZS": 0.8617,
+            "FTNT": -0.3804
           }
         },
         "positive_10d_n": 4,
         "positive_10d_eligible_n": 4,
         "leave_one_out": {
           "removed": "ZS",
-          "score": 82.77
+          "score": 78.83
         }
       },
       "turning_watch": {
@@ -2201,8 +2208,8 @@
           "breadth recovering",
           "no new relative low"
         ],
-        "rs_percentile": 0.504,
-        "drawdown_252d": -0.0816,
+        "rs_percentile": 0.6429,
+        "drawdown_252d": -0.0814,
         "no_new_relative_low": true,
         "stress_caution": false
       },
@@ -2239,8 +2246,8 @@
         "candidate": "Lagging",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": -0.215587,
-        "rs_momentum": -0.155859,
+        "rs_level": -0.222462,
+        "rs_momentum": -0.143882,
         "eligible_n": 3,
         "eligible_members": [
           "JOBY",
@@ -2249,7 +2256,7 @@
         ]
       },
       "heat": {
-        "score": 28.45,
+        "score": 30.16,
         "hot": false,
         "hot_eligible": true,
         "single_stock_driven": false,
@@ -2260,14 +2267,14 @@
           "JOBY"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -1.0836,
+          "risk_adjusted_excess_return": -0.6371,
           "breadth_change": 0.0,
-          "dollar_volume_robust_z": -0.502
+          "dollar_volume_robust_z": -0.7443
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 10.41,
+          "risk_adjusted_excess_return": 21.57,
           "breadth_change": 50.0,
-          "dollar_volume_robust_z": 24.95
+          "dollar_volume_robust_z": 18.89
         },
         "breadth": {
           "now_above": 0,
@@ -2277,18 +2284,18 @@
         "activity": {
           "positive_z_n": 0,
           "eligible_n": 3,
-          "max_dollar_volume_share": 0.5449,
+          "max_dollar_volume_share": 0.5212,
           "stock_z": {
-            "JOBY": -0.502,
-            "ACHR": -1.0657,
-            "EVEX": -0.3362
+            "JOBY": -0.7443,
+            "ACHR": -1.0394,
+            "EVEX": -0.4144
           }
         },
         "positive_10d_n": 0,
         "positive_10d_eligible_n": 3,
         "leave_one_out": {
           "removed": "ACHR",
-          "score": 29.46
+          "score": 29.4
         }
       },
       "turning_watch": {
@@ -2296,11 +2303,12 @@
         "eligible": true,
         "reasons": [
           "RS oversold",
-          "deep drawdown"
+          "deep drawdown",
+          "no new relative low"
         ],
-        "rs_percentile": 0.0913,
-        "drawdown_252d": -0.692,
-        "no_new_relative_low": false,
+        "rs_percentile": 0.0833,
+        "drawdown_252d": -0.6958,
+        "no_new_relative_low": true,
         "stress_caution": false
       },
       "data_quality": {
