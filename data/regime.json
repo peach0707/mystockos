@@ -1,40 +1,40 @@
 {
   "model_version": "1.0",
-  "as_of": "2026-12-09",
-  "updated_at_utc": "2026-12-10T10:38:41.828875+00:00",
+  "as_of": "2026-12-10",
+  "updated_at_utc": "2026-12-11T11:41:06.431704+00:00",
   "market": {
     "label": "Neutral",
     "base_label": "Neutral",
     "raw_label": "Bear",
-    "trend_score": 44.3,
+    "trend_score": 36.89,
     "confidence": "Low",
-    "regime_duration": 21,
+    "regime_duration": 22,
     "factors": {
       "qqq_vs_200dma": {
-        "raw": -0.045726,
-        "score": 30.95
+        "raw": -0.076635,
+        "score": 18.07
       },
       "qqq_63d_return": {
-        "raw": -0.076647,
-        "score": 26.05
+        "raw": -0.114175,
+        "score": 16.46
       },
       "qqq_50dma_vs_200dma": {
-        "raw": 0.011469,
-        "score": 64.34
+        "raw": 0.008207,
+        "score": 60.26
       },
       "rsp_spy_63d_rs": {
-        "raw": 0.071965,
-        "score": 95.98
+        "raw": 0.074521,
+        "score": 97.26
       },
       "hyg_lqd_63d_rs": {
-        "raw": -0.025122,
-        "score": 29.06
+        "raw": -0.026074,
+        "score": 28.27
       }
     },
     "pillars": {
-      "price_trend": 28.5,
-      "breadth": 95.98,
-      "credit": 29.06,
+      "price_trend": 17.26,
+      "breadth": 97.26,
+      "credit": 28.27,
       "sides": [
         "Bear",
         "Bull",
@@ -43,43 +43,43 @@
     }
   },
   "instability": {
-    "label": "Volatile",
-    "score": 66.98,
+    "label": "Unstable",
+    "score": 78.53,
     "factors": {
       "vix": {
-        "raw": 20.73,
-        "score": 52.28
+        "raw": 26.23,
+        "score": 69.47
       },
       "qqq_realized_vol_20d": {
-        "raw": 0.412132,
+        "raw": 0.415514,
         "score": 100.0
       },
       "qqq_drawdown_20d": {
-        "raw": 0.053145,
-        "score": 44.29
+        "raw": 0.08075,
+        "score": 62.97
       }
     }
   },
   "semiconductor": {
     "label": "Strong Bear",
-    "score": 3.56,
-    "vs_qqq_63d": -0.14719,
+    "score": 0.0,
+    "vs_qqq_63d": -0.171163,
     "factors": {
       "soxx_vs_200dma": {
-        "raw": -0.161938,
+        "raw": -0.204207,
         "score": 0.0
       },
       "soxx_63d_return": {
-        "raw": -0.212556,
-        "score": 4.9
+        "raw": -0.265795,
+        "score": 0.0
       },
       "soxx_qqq_63d_rs": {
-        "raw": -0.14719,
+        "raw": -0.171163,
         "score": 0.0
       },
       "soxx_21d_return": {
-        "raw": -0.076383,
-        "score": 15.58
+        "raw": -0.121768,
+        "score": 0.0
       }
     }
   },
@@ -105,8 +105,8 @@
     ],
     "market_data_source": "Twelve Data",
     "vix_source": "Cboe",
-    "market_as_of": "2026-12-09",
-    "vix_as_of": "2026-12-09",
+    "market_as_of": "2026-12-10",
+    "vix_as_of": "2026-12-10",
     "missing_data": false
   }
 }
