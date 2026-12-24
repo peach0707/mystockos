@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-24T17:36:45.982759+00:00",
+  "updated_at": "2026-12-24T22:40:39.467304+00:00",
   "stocks": [
     {
       "ticker": "MU",
-      "price": 767.46,
-      "day": -0.46,
-      "week": -10.74,
-      "month": 21.86,
-      "three_month": -29.09,
+      "price": 760.19,
+      "day": -1.41,
+      "week": -11.59,
+      "month": 20.71,
+      "three_month": -29.76,
       "date": "2026-12-24"
     },
     {
       "ticker": "TSM",
-      "price": 349.74,
-      "day": -0.03,
-      "week": -2.05,
-      "month": 0.15,
-      "three_month": -22.39,
+      "price": 348.11,
+      "day": -0.5,
+      "week": -2.51,
+      "month": -0.31,
+      "three_month": -22.75,
       "date": "2026-12-24"
     },
     {
       "ticker": "AVGO",
-      "price": 399.57,
-      "day": -0.02,
-      "week": 2.71,
-      "month": 32.71,
-      "three_month": 13.26,
+      "price": 398.38,
+      "day": -0.32,
+      "week": 2.4,
+      "month": 32.32,
+      "three_month": 12.92,
       "date": "2026-12-24"
     },
     {
       "ticker": "COHR",
-      "price": 259.49,
-      "day": -0.86,
-      "week": -9.7,
-      "month": 32.23,
-      "three_month": -12.28,
+      "price": 257.4,
+      "day": -1.65,
+      "week": -10.43,
+      "month": 31.17,
+      "three_month": -12.99,
       "date": "2026-12-24"
     },
     {
       "ticker": "LITE",
-      "price": 638.21,
-      "day": -0.9,
-      "week": -8.75,
-      "month": 31.02,
-      "three_month": -32.22,
+      "price": 632.33,
+      "day": -1.81,
+      "week": -9.59,
+      "month": 29.81,
+      "three_month": -32.85,
       "date": "2026-12-24"
     }
   ]
