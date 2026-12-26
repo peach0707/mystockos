@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "profile_version": "1.0",
   "as_of": "2026-12-24",
-  "calculated_at": "2026-12-25T03:23:46.794349+00:00",
+  "calculated_at": "2026-12-26T03:19:38.670084+00:00",
   "theme_selection": {
     "label": "NORMAL",
     "dispersion": 0.0681,
@@ -119,12 +119,11 @@
         }
       },
       "turning_watch": {
-        "active": true,
+        "active": false,
         "eligible": true,
         "reasons": [
           "RS oversold",
           "deep drawdown",
-          "Lagging→Improving",
           "breadth recovering",
           "no new relative low"
         ],
@@ -601,7 +600,7 @@
           "stock_z": {
             "ETN": -1.9388,
             "GEV": -2.8999,
-            "HUBB": -1.5562,
+            "HUBB": -1.5512,
             "NVT": -2.1382,
             "POWL": -0.7387
           }
@@ -1749,8 +1748,8 @@
         "candidate": "Leading",
         "candidate_days": 0,
         "confirmed": true,
-        "rs_level": 0.034104,
-        "rs_momentum": 0.313365,
+        "rs_level": 0.03418,
+        "rs_momentum": 0.313463,
         "eligible_n": 2,
         "eligible_members": [
           "AVAV",
@@ -1768,12 +1767,12 @@
           "KTOS"
         ],
         "raw": {
-          "risk_adjusted_excess_return": -0.6839,
+          "risk_adjusted_excess_return": -0.6831,
           "breadth_change": 0.0,
           "dollar_volume_robust_z": -1.0946
         },
         "factor_scores": {
-          "risk_adjusted_excess_return": 20.4,
+          "risk_adjusted_excess_return": 20.42,
           "breadth_change": 50.0,
           "dollar_volume_robust_z": 10.14
         },
