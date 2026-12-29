@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T00:45:00.949493+00:00",
+  "updated_at": "2026-12-29T07:59:38.983887+00:00",
   "stocks": [
     {
       "ticker": "MU",
-      "price": 745.63,
-      "day": -1.92,
-      "week": -7.53,
-      "month": 24.01,
-      "three_month": -29.26,
+      "price": 746.26,
+      "day": -1.83,
+      "week": -7.45,
+      "month": 24.12,
+      "three_month": -29.2,
       "date": "2026-12-28"
     },
     {
@@ -21,11 +21,11 @@
     },
     {
       "ticker": "AVGO",
-      "price": 404.28,
-      "day": 1.48,
-      "week": 3.38,
-      "month": 34.37,
-      "three_month": 15.65,
+      "price": 404.12,
+      "day": 1.44,
+      "week": 3.34,
+      "month": 34.32,
+      "three_month": 15.6,
       "date": "2026-12-28"
     },
     {
